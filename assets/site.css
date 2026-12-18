@@ -104,6 +104,7 @@ h1 { font-size: 30px; margin: 0 0 12px; }
 .eyecatch { margin: 0 0 22px; }
 .eyecatch img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); }
 .post-head h1 { font-size: 28px; line-height: 1.55; margin: 0 0 14px; letter-spacing: .01em; }
+.ttl-part { display: inline-block; }
 .meta { display: flex; flex-wrap: wrap; gap: 2px 16px; color: var(--ink-3); font-size: 13.5px; margin: 0 0 28px; }
 .meta-by { color: var(--ink-2); font-weight: 700; }
 .lead { color: var(--ink-2); font-size: 17px; margin: 0 0 18px; }
